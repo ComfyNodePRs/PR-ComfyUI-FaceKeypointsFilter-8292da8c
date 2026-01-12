@@ -17,7 +17,7 @@ Search for "FaceKeypointsFilter" in ComfyUI Manager and install.
 1. Navigate to your ComfyUI's `custom_nodes` folder
 2. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ComfyUI-FaceKeypointsFilter.git
+   git clone https://github.com/smartvain/ComfyUI-FaceKeypointsFilter.git
    ```
 3. Restart ComfyUI
 
